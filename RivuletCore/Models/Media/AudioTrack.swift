@@ -39,6 +39,7 @@ extension AudioTrack {
         var name: String
         switch codec.lowercased() {
         case "ac3":                     name = "AC3"
+        case "ac4", "ac-4":             name = "AC-4"
         case "eac3":                    name = "E-AC3"
         case "truehd":                  name = "TrueHD"
         case "dca", "dts":

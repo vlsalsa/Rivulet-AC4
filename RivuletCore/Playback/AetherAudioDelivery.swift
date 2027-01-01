@@ -15,7 +15,9 @@ enum AetherAudioDelivery {
 
     /// Codecs the engine passes through untouched, per `AetherPlayer.load`'s
     /// `audioBridgeMode: .lossless` note. Everything not listed here (TrueHD,
-    /// DTS, DTS-HD MA, MP3, Opus and friends) is re-encoded to FLAC.
+    /// DTS, DTS-HD MA, AC-4, MP3, Opus and friends) is re-encoded to FLAC.
+    /// AC-4 stays off this list on purpose: tvOS cannot decode it, so a future
+    /// engine build that can decode AC-4 still has to bridge it.
     ///
     /// Stored lowercased. `dca` is FFmpeg's name for the DTS family and is
     /// absent for the same reason DTS is: it gets the FLAC encode.

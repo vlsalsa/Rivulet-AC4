@@ -87,6 +87,8 @@ final class AetherLoadTimeoutPolicyTests: XCTestCase {
         XCTAssertTrue(AetherAudioDelivery.isReencoded(codec: "dts"))
         XCTAssertTrue(AetherAudioDelivery.isReencoded(codec: "mp3"))
         XCTAssertTrue(AetherAudioDelivery.isReencoded(codec: "opus"))
+        XCTAssertTrue(AetherAudioDelivery.isReencoded(codec: "ac4"))
+        XCTAssertTrue(AetherAudioDelivery.isReencoded(codec: "AC-4"))
     }
 
     func testStreamCopiedCodecsAreNotReencoded() {
