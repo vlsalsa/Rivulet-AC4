@@ -225,6 +225,7 @@ enum TrackCodec {
         // Audio
         case "aac", "a_aac", "aac_latm": return "aac"
         case "ac3", "a_ac3", "ac-3": return "ac3"
+        case "ac4", "a_ac4", "ac-4": return "ac4"
         case "eac3", "a_eac3", "e-ac-3", "ec-3": return "eac3"
         case "truehd", "a_truehd", "mlp": return "truehd"
         case "dts", "dca": return "dts"

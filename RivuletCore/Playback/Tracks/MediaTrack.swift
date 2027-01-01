@@ -249,6 +249,7 @@ nonisolated struct MediaTrack: Identifiable, Equatable, Sendable {
         switch codec {
         case "aac": return "AAC"
         case "ac3", "a_ac3": return "AC3"
+        case "ac4", "ac-4", "a_ac4": return "AC-4"
         case "eac3", "a_eac3": return "EAC3"
         case "truehd", "a_truehd": return "TrueHD"
         case "dts": return "DTS"

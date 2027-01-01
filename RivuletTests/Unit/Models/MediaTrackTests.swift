@@ -28,6 +28,14 @@ final class MediaTrackTests: XCTestCase {
         XCTAssertEqual(trackAlt.formattedCodec, "AC3")
     }
 
+    func testFormattedCodecMapsAC4() {
+        let track = MediaTrack(id: 1, name: "Track", codec: "ac4")
+        XCTAssertEqual(track.formattedCodec, "AC-4")
+
+        let hyphenated = MediaTrack(id: 1, name: "Track", codec: "ac-4")
+        XCTAssertEqual(hyphenated.formattedCodec, "AC-4")
+    }
+
     func testFormattedCodecMapsEAC3() {
         let track = MediaTrack(id: 1, name: "Track", codec: "eac3")
         XCTAssertEqual(track.formattedCodec, "EAC3")
